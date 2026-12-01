@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sophia's creative graphic design and photography portfolio.">
+    <title>Sophia's Graphic Design Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body id="home">
+
+<header>
+    <div class="header-content">
+        <h1>Sophia's Portfolio</h1>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero" aria-labelledby="hero-title">
+        <span class="hero-star hero-star-left" aria-hidden="true">★</span>
+        <span class="hero-star hero-star-left-small" aria-hidden="true">✦</span>
+        <span class="hero-star hero-star-right" aria-hidden="true">★</span>
+        <span class="hero-star hero-star-right-small" aria-hidden="true">✦</span>
+        <div class="hero-text">
+            <p class="eyebrow">CREATIVE GRAPHIC DESIGN</p>
+            <h2 id="hero-title">Welcome to My Creative Portfolio</h2>
+            <p>Welcome to my graphic design portfolio. Here you can explore my creative work, projects, photography, and design ideas.</p>
+            <a class="button" href="#portfolio">View My Work</a>
+        </div>
+        <div class="profile">
+            <img src="profile.jpg" alt="Sophia's profile picture" width="800" height="800">
+        </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+        <div>
+            <p class="section-kicker">ABOUT THE DESIGNER</p>
+            <h2 id="about-title">About Me</h2>
+            <p>I enjoy creating designs that are colorful, creative, and easy to understand. I like working with typography, photography, and digital artwork. My goal is to make visual work that feels playful, welcoming, and easy to connect with.</p>
+            <div class="social-link">
+                <span>Follow my work on Instagram:</span>
+                <a href="https://www.instagram.com/smh_banners/" target="_blank" rel="noopener noreferrer">@smh_banners ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" aria-labelledby="portfolio-title">
+        <div class="section-heading">
+            <p class="section-kicker">SELECTED WORK</p>
+            <h2 id="portfolio-title">My Work</h2>
+        </div>
+        <div class="portfolio-grid">
+            <article class="portfolio-card featured">
+                <div class="image-wrap">
+                    <img src="kiss.jpg" alt="K.I.S.S. body contouring branding design" width="1200" height="868" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <p class="card-number">01</p>
+                    <h3>K.I.S.S. Branding</h3>
+                    <p>A branding project using simple typography, illustration, and a soft green color palette.</p>
+                </div>
+            </article>
+            <article class="portfolio-card">
+                <div class="image-wrap">
+                    <img src="sonny.jpg" alt="SONNY branding designs" width="900" height="1228" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <p class="card-number">02</p>
+                    <h3>SONNY Branding</h3>
+                    <p>A colorful branding project featuring characters, typography, and playful designs.</p>
+                </div>
+            </article>
+            <article class="portfolio-card">
+                <div class="image-wrap">
+                    <img src="cake.jpg" alt="Pink cake digital illustration" width="900" height="1098" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <p class="card-number">03</p>
+                    <h3>Digital Illustration</h3>
+                    <p>A colorful digital illustration using pink, purple, and playful details.</p>
+                </div>
+            </article>
+            <article class="portfolio-card idea-card">
+                <div class="card-content">
+                    <p class="card-number">04</p>
+                    <h3>Creative Design</h3>
+                    <p>A future project where I can explore new colors, ideas, and design styles.</p>
+                    <a class="button" href="#projects">View Project</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+        <div class="projects-heading">
+            <p class="section-kicker">WHAT I'M EXPLORING</p>
+            <h2 id="projects-title">Projects</h2>
+            <p>My projects let me experiment with different visual ideas while building my creative and technical skills.</p>
+        </div>
+        <div class="project-list">
+            <article class="project-item">
+                <span>01</span>
+                <div><h3>Branding</h3><p>Exploring logos, color systems, typography, and visual identity.</p></div>
+            </article>
+            <article class="project-item">
+                <span>02</span>
+                <div><h3>Photography</h3><p>Practicing composition, lighting, editing, and visual storytelling.</p></div>
+            </article>
+            <article class="project-item">
+                <span>03</span>
+                <div><h3>Digital Art</h3><p>Creating playful illustrations and graphics with a modern pastel style.</p></div>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+        <p class="section-kicker">LET'S CONNECT</p>
+        <h2 id="contact-title">Contact Me</h2>
+        <p>Thank you for visiting my portfolio. I would love to connect with you and share more of my work.</p>
+        <a class="button" href="https://www.instagram.com/smh_banners/" target="_blank" rel="noopener noreferrer">Get In Touch</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Sophia's Graphic Design Portfolio</p>
+    <a class="footer-instagram" href="https://www.instagram.com/smh_banners/" target="_blank" rel="noopener noreferrer">Instagram · @smh_banners ↗</a>
+</footer>
+</body>
+</html>
